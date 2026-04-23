@@ -1,0 +1,82 @@
+# ===========================================================================
+# Claude 관련 파일은 모두 커밋 (CLAUDE.md, .claude/, .mcp.json, .memory/,
+# .learnings/, .claudeignore 등은 .gitignore 대상 아님)
+# ===========================================================================
+
+# --- Claude 백업 디렉토리 (커밋 제외) ---
+.claude-backup-*/
+.claude.backup*/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+!.vscode/settings.json.example
+
+# --- 로그 (Claude hook 로그는 제외하되 민감 로그만 차단) ---
+*.log
+!.claude/logs/.gitkeep
+
+# --- 환경변수 / 시크릿 ---
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+secrets/
+*_secret*
+*_token*
+id_rsa
+id_ed25519
+.aws/
+kubeconfig
+firebase-adminsdk-*.json
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env/
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+.coverage
+.coverage.*
+
+# --- 빌드/배포 산출물 ---
+out/
+*.tar.gz
+*.zip
