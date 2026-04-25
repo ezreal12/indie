@@ -6,6 +6,10 @@
 # --- Claude 백업 디렉토리 (커밋 제외) ---
 .claude-backup-*/
 .claude.backup*/
+*.bak
+
+# --- MCP 런타임 아티팩트 (런타임 중 자동 생성, 커밋 제외) ---
+.openchrome/
 
 # --- OS / Editor ---
 .DS_Store
